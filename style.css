@@ -23,7 +23,7 @@ body {
 }
 
 header {
-    margin-top: 20px;
+    margin-top: 15px;
     position: fixed;
     top: 0;
     left: 0;
@@ -138,8 +138,9 @@ span {
 }
 
 .home-img img {
+    margin-left: 5rem;
     position: relative;
-    width: 32vw;
+    width: 30vw;
     border-radius: 50%;
     box-shadow: 0 0 25px solid #b74b4b;
     cursor: pointer;
@@ -203,6 +204,7 @@ span {
 
 .texto-apresentacao span {
     position: relative;
+    display: inline-block;
 }
 
 .texto-apresentacao span::before {
@@ -231,28 +233,23 @@ span {
 @keyframes words {
 
     0%,
-    20% {
-        content: "Web Developer";
+    30% {
+        content: "Estudante";
     }
 
-    21%,
-    40% {
-        content: "Developer";
+    31%,
+    50% {
+        content: "Desenvolvedor";
     }
 
-    41%,
-    60% {
-        content: "Web Designer";
+    51%,
+    70% {
+        content: "Back-End Developer";
     }
 
-    61%,
-    80% {
-        content: "Youtuber";
-    }
-
-    81%,
+    71%,
     100% {
-        content: "Script Write";
+        content: "Front-End Developer";
     }
 }
 
